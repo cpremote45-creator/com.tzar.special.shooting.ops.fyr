@@ -1,6 +1,5 @@
 {
   "apps": [
- 
     {
       "name": "Pizza Delivery Sim OL",
       "packageName": "com.delivery.pidzaa.rydx",
@@ -8,7 +7,6 @@
       "storeUrl": "https://www.amazon.com/Pizza-Delivery-Simulator-Food-Bike/dp/B0GJ3BDYQ5",
       "rewardedVideoURL": "https://files.catbox.moe/x6mgat.mp4"
     },
-  
     {
       "name": "Car Driving Simulator OL",
       "packageName": "com.dts.car.driving.simulator",
